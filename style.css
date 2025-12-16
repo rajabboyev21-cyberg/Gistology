@@ -1,0 +1,73 @@
+/* Asosiy tanlangan orqa fon */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-image: url('images/background.jpg'); /* Orqa fon rasmi */
+    background-size: cover;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: rgba(76, 175, 80, 0.8);
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+/* Navbar */
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main kontent */
+main {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.85);
+    margin: 20px auto;
+    max-width: 1000px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(221, 221, 221, 0.8);
+    margin-top: 20px;
+    border-top: 1px solid #ccc;
+}
+
+/* Rasmlar */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* Rasm joylashuvi */
+.center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.left-img {
+    float: left;
+    margin-right: 20px;
+}
+
+.right-img {
+    float: right;
+    margin-left: 20px;
+}
